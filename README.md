@@ -31,7 +31,7 @@ The finished NesTim product uses a custom distribution license, **not MIT**:
 - **Without prior written authorization from the author, you may not publicly create branches, derivative distributions, or repackaged versions, nor use it commercially or distribute for a fee**;
 - For creating branches, distributions, ports, or community promotion, please contact the author for authorization first.
 
-See the repository LICENSE for details.
+See the repository `LICENSE` for details.
 
 Contact for authorization:
 - Email: zeroairspace@outlook.com
