@@ -1,0 +1,30 @@
+NesTim Custom Source-Available License (v1.0)
+Copyright (c) 2026 xnyxyzaf / NesTim
+
+1. License Scope
+This license applies to the currently public NesTim source code, docs, build scripts, and other related files in this repo (we'll call it "this project").
+
+2. What You Can Do
+You can do the following as long as you keep the copyright and license notice:
+(a) Download, read, compile, and run this project for learning, research, or testing;
+(b) Modify the project locally for non-commercial learning;
+(c) Share non-commercial tech discussions, reviews, or quotes as long as you credit the source.
+
+3. What You Can't Do
+Without written permission from the author (xnyxyzaf), you can't:
+(a) Publicly release this project or modified versions as forks, distributions, or derivative works;
+(b) Resell, charge for distribution, package for sale, or include in commercial products;
+(c) Pretend to be NesTim or the author in any statements;
+(d) Redistribute after removing or hiding the copyright/license notice.
+
+4. Forks, Releases, and Collaborations
+If you want to create public forks, releases, ports, commercial collaborations, or community promotions based on this project, contact the author first with the purpose, scope, and distribution details, and get written permission.
+
+5. Rights Not Granted
+This license only covers the current released content and doesn't automatically give rights to future versions, unpublished components, internal tools, or trademarks. The author keeps all rights not explicitly given.
+
+6. Disclaimer
+This project is provided "as is" with no guarantees. You are responsible for risks when compiling, running, or handling data.
+
+7. Termination
+Breaking this license ends your rights automatically. You must stop using it immediately and delete relevant files.
