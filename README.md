@@ -1,6 +1,6 @@
 # NesTim OS
 
-NesTim is a lightweight bare-metal operating system developed from scratch, aimed at providing a clear, controllable, and maintainable low-level runtime environment under limited hardware resources.
+NesTim is a lightweight bare-metal operating system independently developed from scratch, aiming to provide a clear, controllable, and sustainably maintainable low-level operating environment under limited hardware resources.
 
 ## Current Status
 
@@ -8,35 +8,33 @@ NesTim is a lightweight bare-metal operating system developed from scratch, aime
 - Size: approximately 80,000 lines of code
 - Bootloader: Limine
 - UI: Written in Zig
-- Integrated multiple high-level language runtimes and assembly language
-- Core kernel is basically complete; future iterations will mainly focus on kernel updates, UI improvements, and driver maintenance
+- Integrated with multiple high-level language runtimes and assembly language
+- The core kernel is basically complete; future iterations will primarily focus on kernel updates, UI improvements, and driver maintenance
 
 ## Project Positioning
 
-NesTim serves as the underlying host for a self-developed vertical technology stack:
+NesTim serves as the foundational host for a self-developed vertical technology stack:
 
-- NesTim: operating system kernel, scheduling, UI, and runtime hosting
-
-## Building and Running
+- NesTim: operating system kernel, scheduling, UI, and runtime support
 
 ## License and Authorization
 
-NesTim uses a custom source code license and is not MIT:
+NesTim uses a custom source code license and is not MIT licensed:
 
-- Permits personal learning, reading, compiling, local modifications, and non-commercial research;
-- Without prior written authorization from the author, branches, distributions, derivative projects, commercial use, or paid distribution are prohibited;
-- To create branches, distributions, or collaborative promotions, please contact the author for authorization;
+- Allows personal learning, reading, compiling, local modifications, and non-commercial research;
+- Without prior written authorization from the author, public creation of branches, distributions, derivative projects, or commercial/paid distribution is prohibited;
+- For creating branches, distributions, or collaborative promotion, please contact the author for authorization;
 - The system is completely free to distribute, and repackaging for profit is prohibited
 
-See the repository LICENSE for details.
+See the LICENSE file in the repository for details.
 
-Authorization contact:
+Authorization Contact:
 - Email: zeroairspace@outlook.com
 
 ## Voluntary Donations
 
-NesTim remains free. If you support this project, voluntary donations to help maintain it and assist in fundraising for the hardware resources required for RoZen training are greatly appreciated.
+NesTim remains free. If you support this project and are willing to voluntarily donate to aid continued maintenance and help fund the hardware resources required for RoZen training, it is greatly appreciated.
 
 Donations are entirely voluntary and do not constitute a purchase, investment, or any promise of return.
 
-- For donations, please contact the author: zeroairspace@outlook.com
+- To donate, please contact the author: zeroairspace@outlook.com
